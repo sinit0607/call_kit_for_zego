@@ -3,7 +3,7 @@ description: >-
   Real-time audio/video calling for Flutter, powered by ZEGOCLOUD, with native
   CallKit and Android ConnectionService incoming-call UI. Includes a demo
   signaling server.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/sinit0607/call_kit_for_zego
 repository: https://github.com/sinit0607/call_kit_for_zego
 issue_tracker: https://github.com/sinit0607/call_kit_for_zego/issues
@@ -24,7 +24,7 @@ dependencies:
     sdk: flutter
 
   # Real-time communication
-  zego_express_engine: ^3.24.0
+  zego_express_engine: ^3.25.0
 
   # Native incoming call UI
   flutter_callkit_incoming: ^3.1.5

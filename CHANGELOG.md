@@ -15,6 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - End-to-end encryption
 - Call quality metrics
 
+## [1.0.1] - 2026-11-27
+
+### Changed
+- Requires `zego_express_engine` ^3.25.0 (was ^3.24.0), the latest ZEGO Express SDK. No API changes in this package.
+
 ## [1.0.0] - 2026-09-05
 
 First public release, published as `call_kit_for_zego`.
