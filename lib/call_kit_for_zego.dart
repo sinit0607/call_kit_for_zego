@@ -86,7 +86,7 @@ export 'src/widgets/rtc_video_view.dart';
 export 'src/widgets/chat_screen.dart';
 
 // Re-export ZEGOCLOUD types needed for live streaming callbacks
-export 'package:zego_express_engine/zego_express_engine.dart'
+export 'package:call_kit_for_zego/zego_express_engine.dart'
   show ZegoViewMode, ZegoUpdateType, ZegoPlayerState, ZegoStream, ZegoUser;
 
 // ════════════════════════════════════════════════════════════════════════════

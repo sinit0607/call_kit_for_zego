@@ -4,7 +4,7 @@ import '../models/live_stream_data.dart';
 import '../models/live_stream_type.dart';
 import '../services/zego_live_service.dart';
 import '../utils/rtc_logger.dart';
-import 'package:zego_express_engine/zego_express_engine.dart';
+import 'package:call_kit_for_zego/zego_express_engine.dart';
 
 /// Controller for live streaming (1-to-many broadcast)
 /// Manages both broadcaster (host going live) and viewer experiences

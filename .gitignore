@@ -14,3 +14,7 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+
+# Zego native SDKs, downloaded at build time from Zego (never committed or published)
+/android/libs/
+/ios/libs/

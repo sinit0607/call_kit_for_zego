@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:flutter/services.dart';
-import 'package:zego_express_engine/zego_express_engine.dart';
+import 'package:call_kit_for_zego/zego_express_engine.dart';
 import '../config/rtc_call_config.dart';
 import '../models/call_error.dart';
 import '../models/call_type.dart';

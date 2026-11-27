@@ -1,6 +1,6 @@
 import 'dart:developer' as dev;
 import 'package:flutter/material.dart';
-import 'package:zego_express_engine/zego_express_engine.dart';
+import 'package:call_kit_for_zego/zego_express_engine.dart';
 
 /// Widget for rendering remote user's video stream
 ///

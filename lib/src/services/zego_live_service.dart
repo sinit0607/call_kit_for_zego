@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:flutter/widgets.dart';
-import 'package:zego_express_engine/zego_express_engine.dart';
+import 'package:call_kit_for_zego/zego_express_engine.dart';
 import '../utils/rtc_logger.dart';
 
 /// Service wrapper for ZEGOCLOUD Express Engine — Live Streaming mode

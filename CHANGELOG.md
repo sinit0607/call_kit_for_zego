@@ -15,6 +15,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - End-to-end encryption
 - Call quality metrics
 
+## [1.1.0] - unreleased
+
+### Changed
+- The ZEGO Express plugin (zego_express_engine 3.25.0, MIT) is now bundled in this package, so iOS supports Swift Package Manager (`ios/call_kit_for_zego/Package.swift`). CocoaPods still works through `ios/call_kit_for_zego.podspec`.
+- The ZEGO iOS SDK is downloaded by SwiftPM straight from ZEGO's official link (checksum verified); it is never redistributed by this package. Android downloads its SDK from ZEGO at build time as before.
+
+### Breaking
+- Apps must remove their own `zego_express_engine` dependency and import `package:call_kit_for_zego/zego_express_engine.dart` instead (same API). Having both would put the ZEGO plugin into the app twice.
+- Web is not supported (it never was by this package).
+
 ## [1.0.1] - 2026-11-27
 
 ### Changed
